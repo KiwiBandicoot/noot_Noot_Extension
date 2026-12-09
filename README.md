@@ -1,10 +1,7 @@
 <p align="center">
-  <img  height = 300 src="https://legendary-digital-network-assets.s3.amazonaws.com/wp-content/uploads/2024/10/21151641/Pingu.jpg"/>
+  <img height="300" src="[https://legendary-digital-network-assets.s3.amazonaws.com/wp-content/uploads/2024/10/21151641/Pingu.jpg](https://legendary-digital-network-assets.s3.amazonaws.com/wp-content/uploads/2024/10/21151641/Pingu.jpg)" alt="Pingu" />
 </p>
-<h2 align = "left">
-  NOOT NOOT!
 
-#Simple google chrome extension, Where we're being cheeky and replacing youtube thumbnails with pingu.
-
-
-</h2>
+```yaml
+tagline: NOOT NOOT!
+description: Simple Google Chrome extension where we're being cheeky and replacing web images & YouTube thumbnails with Pingu.
